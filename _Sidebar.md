@@ -1,1 +1,1 @@
- [[طراحی وب جیرا وب  link|jiraweb.ir]]
+[طراح وب جیرا وب ](jiraweb.ir)
