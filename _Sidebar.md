@@ -1,1 +1,1 @@
-[[my internal link|internal-ref]]
+ [[طراحی وب جیرا وب  link|internal-ref]]
